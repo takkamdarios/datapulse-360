@@ -20,6 +20,8 @@
 - [x] FastAPI health + portfolio endpoints + tests (3 passed)
 - [x] GitHub Actions CI workflow
 - [x] Private publisher at `%USERPROFILE%\.datapulse-publisher\` (outside Git)
+- [x] AI4I downloaded from UCI into gitignored `data/raw/ai4i/`
+- [x] Local Bronze ingest (`data/pipelines/bronze_ingest.py`) + test
 
 ### Blocked / needs manual action
 

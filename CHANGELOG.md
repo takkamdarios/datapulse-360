@@ -12,3 +12,5 @@ All notable changes to DataPulse 360 are documented in this file.
 - Dataset registry draft with provenance fields.
 - FastAPI health and portfolio read endpoints (seeded fixtures).
 - GitHub Actions CI skeleton for Python lint/tests.
+- AI4I 2020 dataset fetched from UCI into gitignored raw storage; registry updated.
+- Local Bronze parquet ingest with source/batch metadata.
