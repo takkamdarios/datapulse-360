@@ -7,9 +7,13 @@ services:
       - "8360:8000"
     environment:
       SAMPLE_OUTPUT_DIR: /app/data/samples
+      GOLD_DIR: /app/data/gold
+      JWT_SECRET: change-me-local-only
       LLM_PROVIDER: mock
+      API_CORS_ORIGINS: http://localhost:3000,http://localhost:3360,http://127.0.0.1:3360
     volumes:
       - ./data/samples:/app/data/samples:ro
+      - ./data/gold:/app/data/gold:ro
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
       interval: 30s

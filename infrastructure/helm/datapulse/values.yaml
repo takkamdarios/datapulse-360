@@ -1,0 +1,6 @@
+image: datapulse-api:local
+replicaCount: 1
+service:
+  port: 8360
+  targetPort: 8000
+jwtSecret: change-me-local-only

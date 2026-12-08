@@ -21,16 +21,23 @@ Application Owners, CIO, CFO, CDO, data engineers/analysts, IT service managers,
 | Synthetic enterprise data (seed 360) | Working |
 | AI4I public dataset (UCI) | Downloaded locally (gitignored raw) |
 | Local Bronze → Silver → Gold + star exports | Working (pandas/parquet precursor) |
-| FastAPI portfolio API | Working (`:8360` via Docker) |
-| Custom MCP analytical tools | Implemented (auth token required) |
-| AI4I model trained/evaluated | Working (metrics committed; model artifact local) |
-| **Actual Databricks workspace run** | **Blocked** — Free Edition auth required |
-| **Genuine Power BI Desktop reports** | **Not yet** — DAX specs + Gold CSV ready for import |
-| Next.js portfolio UI / Figma | Not started |
-| Local Kubernetes | Not started (kind/k3d missing) |
-| Terraform validate | Modules pending (CLI missing) |
+| FastAPI + JWT/RBAC | Working (`:8360`) |
+| Next.js web app | Working (`:3360`) — login, executive, portfolio, licenses, incidents |
+| Custom MCP analytical tools | Implemented (token auth) |
+| AI4I model trained/evaluated | Working; Gold predictions integrated |
+| kind Kubernetes deploy | Working (`kind-datapulse`, health via `:8361`) |
+| Terraform validate | Working (`terraform validate` success) |
+| Screenshots | [docs/screenshots/](docs/screenshots/) |
+| **Kaggle CLI download** | **Blocked** — run `kaggle auth login` once |
+| **Actual Databricks workspace run** | **Blocked** — see `docs/databricks-setup.md` |
+| **Power BI Desktop verification** | **PBIP ready** — open in Desktop (`powerbi/documentation/open-in-desktop.md`) |
+| Figma | Design tokens/wireframes pending verified Figma file |
 
-Progress tracker: [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md) · [docs/objective-tracker.md](docs/objective-tracker.md) · [docs/audit/PROJECT_AUDIT.md](docs/audit/PROJECT_AUDIT.md)
+![Login](docs/screenshots/web-login.png)
+
+![Executive](docs/screenshots/web-executive.png)
+
+Progress tracker: [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md) · [docs/objective-tracker.md](docs/objective-tracker.md) · [docs/ports.md](docs/ports.md)
 
 ## Architecture
 

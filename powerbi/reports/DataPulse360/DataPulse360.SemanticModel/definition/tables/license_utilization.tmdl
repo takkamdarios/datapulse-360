@@ -1,0 +1,52 @@
+table license_utilization
+	lineageTag: 22222222-2222-2222-2222-222222222201
+
+	column application_id
+		dataType: string
+		lineageTag: 22222222-2222-2222-2222-222222222202
+		summarizeBy: none
+		sourceColumn: application_id
+
+	column purchased_seats
+		dataType: int64
+		formatString: 0
+		lineageTag: 22222222-2222-2222-2222-222222222203
+		summarizeBy: sum
+		sourceColumn: purchased_seats
+
+	column assigned_licenses
+		dataType: int64
+		formatString: 0
+		lineageTag: 22222222-2222-2222-2222-222222222204
+		summarizeBy: sum
+		sourceColumn: assigned_licenses
+
+	column active_licenses
+		dataType: int64
+		formatString: 0
+		lineageTag: 22222222-2222-2222-2222-222222222205
+		summarizeBy: sum
+		sourceColumn: active_licenses
+
+	column inactive_candidates
+		dataType: int64
+		formatString: 0
+		lineageTag: 22222222-2222-2222-2222-222222222206
+		summarizeBy: sum
+		sourceColumn: inactive_candidates
+
+	column potential_annual_savings_eur
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 22222222-2222-2222-2222-222222222207
+		summarizeBy: sum
+		sourceColumn: potential_annual_savings_eur
+
+	partition license_utilization = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(File.Contents("../../../data/gold/license_utilization/license_utilization.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    Promote = Table.PromoteHeaders(Source, [PromoteAllScalars=true])
+			in
+			    Promote
