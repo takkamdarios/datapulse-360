@@ -1,0 +1,90 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+kaggle.json
+.databricks/
+.databrickscfg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Data artifacts (keep schemas/samples; exclude raw/restricted)
+data/raw/**
+!data/raw/.gitkeep
+data/bronze/**
+!data/bronze/.gitkeep
+data/silver/**
+!data/silver/.gitkeep
+data/gold/**
+!data/gold/.gitkeep
+*.parquet
+*.delta/
+mlruns/
+machine-learning/mlruns/
+!machine-learning/mlruns/.gitkeep
+
+# Large / generated
+*.pbix
+!powerbi/**/*.pbip
+!powerbi/**/*.pbir
+!powerbi/**/*.tmdl
+*.zip
+*.7z
+*.tar.gz
+
+# Terraform / Kubernetes local
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+kubeconfig
+*.kubeconfig
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Private publisher (must never be committed)
+.publisher/
+publisher-local/
+
+# Screenshots with unsanitized metadata (keep docs/screenshots/*.png after review)
+docs/screenshots/.tmp/
+
+# Docker
+docker-compose.override.yml

@@ -1,0 +1,151 @@
+organization_id,application_id,application_name,department_id,department_name,owner_id,criticality,lifecycle_status,supplier_id,hosting_model,annual_cost_eur,renewal_date,provenance
+eurotrans-group,APP-0001,EuroApp 0001,DEP-ENG,Engineering,USR-OWN-0190,low,decline,SUP-006,on_prem,416973.0,2026-06-01,synthetic-eurotrans-fictional
+eurotrans-group,APP-0002,EuroApp 0002,DEP-OPS,Operations,USR-OWN-0191,high,maturity,SUP-008,iaas,120020.0,2026-12-11,synthetic-eurotrans-fictional
+eurotrans-group,APP-0003,EuroApp 0003,DEP-SEC,Security,USR-OWN-0224,high,growth,SUP-001,saas,44118.0,2027-01-25,synthetic-eurotrans-fictional
+eurotrans-group,APP-0004,EuroApp 0004,DEP-PRO,Procurement,USR-OWN-0174,medium,growth,SUP-008,hybrid,35486.0,2026-02-15,synthetic-eurotrans-fictional
+eurotrans-group,APP-0005,EuroApp 0005,DEP-OPS,Operations,USR-OWN-0281,low,maturity,SUP-007,saas,447493.0,2026-08-27,synthetic-eurotrans-fictional
+eurotrans-group,APP-0006,EuroApp 0006,DEP-LOG,Logistics,USR-OWN-0036,low,maturity,SUP-004,iaas,387517.0,2026-09-01,synthetic-eurotrans-fictional
+eurotrans-group,APP-0007,EuroApp 0007,DEP-PRO,Procurement,USR-OWN-0129,medium,decline,SUP-004,iaas,224315.0,2026-07-06,synthetic-eurotrans-fictional
+eurotrans-group,APP-0008,EuroApp 0008,DEP-LOG,Logistics,USR-OWN-0075,low,maturity,SUP-001,on_prem,273248.0,2026-04-12,synthetic-eurotrans-fictional
+eurotrans-group,APP-0009,EuroApp 0009,DEP-LOG,Logistics,USR-OWN-0049,low,maturity,SUP-001,hybrid,348486.0,2026-11-22,synthetic-eurotrans-fictional
+eurotrans-group,APP-0010,EuroApp 0010,DEP-HR,Human Resources,USR-OWN-0195,critical,growth,SUP-003,saas,147274.0,2026-09-11,synthetic-eurotrans-fictional
+eurotrans-group,APP-0011,EuroApp 0011,DEP-OPS,Operations,USR-OWN-0139,medium,retirement,SUP-006,on_prem,422551.0,2026-05-14,synthetic-eurotrans-fictional
+eurotrans-group,APP-0012,EuroApp 0012,DEP-FIN,Finance,USR-OWN-0095,high,decline,SUP-003,iaas,189439.0,2026-12-31,synthetic-eurotrans-fictional
+eurotrans-group,APP-0013,EuroApp 0013,DEP-FIN,Finance,USR-OWN-0106,low,maturity,SUP-001,iaas,336444.0,2026-02-24,synthetic-eurotrans-fictional
+eurotrans-group,APP-0014,EuroApp 0014,DEP-OPS,Operations,USR-OWN-0062,medium,decline,SUP-006,iaas,283327.0,2026-02-13,synthetic-eurotrans-fictional
+eurotrans-group,APP-0015,EuroApp 0015,DEP-SEC,Security,USR-OWN-0141,medium,retirement,SUP-005,on_prem,179062.0,2026-06-06,synthetic-eurotrans-fictional
+eurotrans-group,APP-0016,EuroApp 0016,DEP-PRO,Procurement,USR-OWN-0230,medium,growth,SUP-005,iaas,282030.0,2026-06-22,synthetic-eurotrans-fictional
+eurotrans-group,APP-0017,EuroApp 0017,DEP-LOG,Logistics,USR-OWN-0111,low,introduction,SUP-001,saas,111535.0,2026-04-25,synthetic-eurotrans-fictional
+eurotrans-group,APP-0018,EuroApp 0018,DEP-IT,Information Technology,USR-OWN-0234,medium,retirement,SUP-006,on_prem,43146.0,2026-04-05,synthetic-eurotrans-fictional
+eurotrans-group,APP-0019,EuroApp 0019,DEP-SEC,Security,USR-OWN-0299,medium,maturity,SUP-006,on_prem,393444.0,2026-09-06,synthetic-eurotrans-fictional
+eurotrans-group,APP-0020,EuroApp 0020,DEP-ENG,Engineering,USR-OWN-0129,low,maturity,SUP-001,on_prem,72042.0,2026-07-27,synthetic-eurotrans-fictional
+eurotrans-group,APP-0021,EuroApp 0021,DEP-ENG,Engineering,USR-OWN-0272,medium,maturity,SUP-003,saas,272069.0,2027-01-10,synthetic-eurotrans-fictional
+eurotrans-group,APP-0022,EuroApp 0022,DEP-PRO,Procurement,USR-OWN-0249,medium,maturity,SUP-005,iaas,18499.0,2026-12-25,synthetic-eurotrans-fictional
+eurotrans-group,APP-0023,EuroApp 0023,DEP-SEC,Security,USR-OWN-0106,high,growth,SUP-005,hybrid,5136.0,2026-02-27,synthetic-eurotrans-fictional
+eurotrans-group,APP-0024,EuroApp 0024,DEP-HR,Human Resources,USR-OWN-0257,low,maturity,SUP-006,iaas,422056.0,2026-10-20,synthetic-eurotrans-fictional
+eurotrans-group,APP-0025,EuroApp 0025,DEP-PRO,Procurement,USR-OWN-0071,critical,growth,SUP-003,hybrid,76951.0,2026-01-18,synthetic-eurotrans-fictional
+eurotrans-group,APP-0026,EuroApp 0026,DEP-SEC,Security,USR-OWN-0024,low,maturity,SUP-005,iaas,267859.0,2026-08-30,synthetic-eurotrans-fictional
+eurotrans-group,APP-0027,EuroApp 0027,DEP-HR,Human Resources,USR-OWN-0128,medium,retirement,SUP-001,on_prem,118993.0,2026-05-03,synthetic-eurotrans-fictional
+eurotrans-group,APP-0028,EuroApp 0028,DEP-OPS,Operations,USR-OWN-0037,medium,maturity,SUP-007,on_prem,95048.0,2026-08-31,synthetic-eurotrans-fictional
+eurotrans-group,APP-0029,EuroApp 0029,DEP-PRO,Procurement,USR-OWN-0295,medium,decline,SUP-005,hybrid,170673.0,2026-05-05,synthetic-eurotrans-fictional
+eurotrans-group,APP-0030,EuroApp 0030,DEP-IT,Information Technology,USR-OWN-0035,medium,retirement,SUP-007,on_prem,228195.0,2026-05-11,synthetic-eurotrans-fictional
+eurotrans-group,APP-0031,EuroApp 0031,DEP-ENG,Engineering,USR-OWN-0019,critical,introduction,SUP-001,on_prem,125261.0,2026-11-15,synthetic-eurotrans-fictional
+eurotrans-group,APP-0032,EuroApp 0032,DEP-PRO,Procurement,USR-OWN-0232,low,maturity,SUP-008,on_prem,193865.0,2026-04-03,synthetic-eurotrans-fictional
+eurotrans-group,APP-0033,EuroApp 0033,DEP-PRO,Procurement,USR-OWN-0284,medium,growth,SUP-008,saas,37427.0,2026-09-10,synthetic-eurotrans-fictional
+eurotrans-group,APP-0034,EuroApp 0034,DEP-FIN,Finance,USR-OWN-0157,critical,maturity,SUP-008,hybrid,302202.0,2026-05-09,synthetic-eurotrans-fictional
+eurotrans-group,APP-0035,EuroApp 0035,DEP-OPS,Operations,USR-OWN-0145,low,maturity,SUP-007,on_prem,432534.0,2026-12-22,synthetic-eurotrans-fictional
+eurotrans-group,APP-0036,EuroApp 0036,DEP-SEC,Security,USR-OWN-0272,low,growth,SUP-003,iaas,430396.0,2026-04-28,synthetic-eurotrans-fictional
+eurotrans-group,APP-0037,EuroApp 0037,DEP-OPS,Operations,USR-OWN-0031,high,decline,SUP-004,on_prem,387167.0,2026-01-16,synthetic-eurotrans-fictional
+eurotrans-group,APP-0038,EuroApp 0038,DEP-ENG,Engineering,USR-OWN-0269,critical,growth,SUP-007,on_prem,308870.0,2027-01-18,synthetic-eurotrans-fictional
+eurotrans-group,APP-0039,EuroApp 0039,DEP-SEC,Security,USR-OWN-0223,low,growth,SUP-003,on_prem,426499.0,2026-10-01,synthetic-eurotrans-fictional
+eurotrans-group,APP-0040,EuroApp 0040,DEP-HR,Human Resources,USR-OWN-0203,critical,maturity,SUP-007,hybrid,373834.0,2026-11-02,synthetic-eurotrans-fictional
+eurotrans-group,APP-0041,EuroApp 0041,DEP-PRO,Procurement,USR-OWN-0238,high,introduction,SUP-005,on_prem,78437.0,2026-07-29,synthetic-eurotrans-fictional
+eurotrans-group,APP-0042,EuroApp 0042,DEP-FIN,Finance,USR-OWN-0270,medium,maturity,SUP-004,on_prem,398005.0,2026-11-02,synthetic-eurotrans-fictional
+eurotrans-group,APP-0043,EuroApp 0043,DEP-PRO,Procurement,USR-OWN-0089,medium,maturity,SUP-006,hybrid,376373.0,2026-04-20,synthetic-eurotrans-fictional
+eurotrans-group,APP-0044,EuroApp 0044,DEP-SEC,Security,USR-OWN-0230,critical,maturity,SUP-003,saas,255325.0,2026-02-11,synthetic-eurotrans-fictional
+eurotrans-group,APP-0045,EuroApp 0045,DEP-OPS,Operations,USR-OWN-0200,medium,decline,SUP-003,saas,64177.0,2026-04-14,synthetic-eurotrans-fictional
+eurotrans-group,APP-0046,EuroApp 0046,DEP-HR,Human Resources,USR-OWN-0201,high,maturity,SUP-002,on_prem,430159.0,2026-08-19,synthetic-eurotrans-fictional
+eurotrans-group,APP-0047,EuroApp 0047,DEP-FIN,Finance,USR-OWN-0197,medium,maturity,SUP-002,iaas,241051.0,2026-03-30,synthetic-eurotrans-fictional
+eurotrans-group,APP-0048,EuroApp 0048,DEP-OPS,Operations,USR-OWN-0087,medium,introduction,SUP-005,hybrid,249230.0,2027-01-30,synthetic-eurotrans-fictional
+eurotrans-group,APP-0049,EuroApp 0049,DEP-SEC,Security,USR-OWN-0286,low,growth,SUP-001,iaas,275152.0,2026-02-23,synthetic-eurotrans-fictional
+eurotrans-group,APP-0050,EuroApp 0050,DEP-IT,Information Technology,USR-OWN-0220,low,retirement,SUP-001,saas,53903.0,2026-11-21,synthetic-eurotrans-fictional
+eurotrans-group,APP-0051,EuroApp 0051,DEP-PRO,Procurement,USR-OWN-0039,high,maturity,SUP-006,saas,316596.0,2026-03-14,synthetic-eurotrans-fictional
+eurotrans-group,APP-0052,EuroApp 0052,DEP-PRO,Procurement,USR-OWN-0086,high,maturity,SUP-007,hybrid,269984.0,2026-12-04,synthetic-eurotrans-fictional
+eurotrans-group,APP-0053,EuroApp 0053,DEP-FIN,Finance,USR-OWN-0032,medium,growth,SUP-002,saas,122227.0,2026-11-28,synthetic-eurotrans-fictional
+eurotrans-group,APP-0054,EuroApp 0054,DEP-PRO,Procurement,USR-OWN-0239,medium,growth,SUP-001,saas,314438.0,2026-02-20,synthetic-eurotrans-fictional
+eurotrans-group,APP-0055,EuroApp 0055,DEP-IT,Information Technology,USR-OWN-0275,high,growth,SUP-003,hybrid,410299.0,2026-06-24,synthetic-eurotrans-fictional
+eurotrans-group,APP-0056,EuroApp 0056,DEP-ENG,Engineering,USR-OWN-0155,high,growth,SUP-006,saas,337702.0,2027-01-11,synthetic-eurotrans-fictional
+eurotrans-group,APP-0057,EuroApp 0057,DEP-SEC,Security,USR-OWN-0222,medium,decline,SUP-005,iaas,232652.0,2026-02-05,synthetic-eurotrans-fictional
+eurotrans-group,APP-0058,EuroApp 0058,DEP-ENG,Engineering,USR-OWN-0171,medium,growth,SUP-005,hybrid,422173.0,2026-06-08,synthetic-eurotrans-fictional
+eurotrans-group,APP-0059,EuroApp 0059,DEP-HR,Human Resources,USR-OWN-0081,critical,maturity,SUP-005,hybrid,8358.0,2026-04-18,synthetic-eurotrans-fictional
+eurotrans-group,APP-0060,EuroApp 0060,DEP-ENG,Engineering,USR-OWN-0114,high,maturity,SUP-001,hybrid,218765.0,2026-03-26,synthetic-eurotrans-fictional
+eurotrans-group,APP-0061,EuroApp 0061,DEP-IT,Information Technology,USR-OWN-0114,critical,maturity,SUP-003,saas,411167.0,2026-08-16,synthetic-eurotrans-fictional
+eurotrans-group,APP-0062,EuroApp 0062,DEP-FIN,Finance,USR-OWN-0285,low,maturity,SUP-007,hybrid,315827.0,2026-10-13,synthetic-eurotrans-fictional
+eurotrans-group,APP-0063,EuroApp 0063,DEP-OPS,Operations,USR-OWN-0227,medium,maturity,SUP-001,hybrid,181032.0,2026-08-19,synthetic-eurotrans-fictional
+eurotrans-group,APP-0064,EuroApp 0064,DEP-LOG,Logistics,USR-OWN-0130,critical,maturity,SUP-002,on_prem,288845.0,2026-03-10,synthetic-eurotrans-fictional
+eurotrans-group,APP-0065,EuroApp 0065,DEP-LOG,Logistics,USR-OWN-0094,low,maturity,SUP-006,hybrid,159163.0,2026-03-25,synthetic-eurotrans-fictional
+eurotrans-group,APP-0066,EuroApp 0066,DEP-FIN,Finance,USR-OWN-0210,low,introduction,SUP-004,hybrid,125151.0,2026-09-06,synthetic-eurotrans-fictional
+eurotrans-group,APP-0067,EuroApp 0067,DEP-SEC,Security,USR-OWN-0099,medium,maturity,SUP-005,on_prem,76903.0,2027-01-19,synthetic-eurotrans-fictional
+eurotrans-group,APP-0068,EuroApp 0068,DEP-SEC,Security,USR-OWN-0013,medium,maturity,SUP-005,iaas,119375.0,2026-07-11,synthetic-eurotrans-fictional
+eurotrans-group,APP-0069,EuroApp 0069,DEP-FIN,Finance,USR-OWN-0236,low,growth,SUP-007,hybrid,373846.0,2026-03-20,synthetic-eurotrans-fictional
+eurotrans-group,APP-0070,EuroApp 0070,DEP-LOG,Logistics,USR-OWN-0077,medium,maturity,SUP-001,saas,107000.0,2026-12-20,synthetic-eurotrans-fictional
+eurotrans-group,APP-0071,EuroApp 0071,DEP-OPS,Operations,USR-OWN-0042,medium,maturity,SUP-004,saas,119248.0,2026-11-04,synthetic-eurotrans-fictional
+eurotrans-group,APP-0072,EuroApp 0072,DEP-IT,Information Technology,USR-OWN-0019,high,introduction,SUP-001,iaas,147756.0,2026-02-01,synthetic-eurotrans-fictional
+eurotrans-group,APP-0073,EuroApp 0073,DEP-PRO,Procurement,USR-OWN-0007,low,maturity,SUP-004,hybrid,412905.0,2026-06-10,synthetic-eurotrans-fictional
+eurotrans-group,APP-0074,EuroApp 0074,DEP-LOG,Logistics,USR-OWN-0296,high,growth,SUP-005,saas,229969.0,2026-02-14,synthetic-eurotrans-fictional
+eurotrans-group,APP-0075,EuroApp 0075,DEP-HR,Human Resources,USR-OWN-0005,high,maturity,SUP-005,on_prem,162563.0,2026-01-26,synthetic-eurotrans-fictional
+eurotrans-group,APP-0076,EuroApp 0076,DEP-OPS,Operations,USR-OWN-0019,medium,growth,SUP-002,saas,210754.0,2026-04-30,synthetic-eurotrans-fictional
+eurotrans-group,APP-0077,EuroApp 0077,DEP-LOG,Logistics,USR-OWN-0025,high,decline,SUP-005,saas,277496.0,2026-08-29,synthetic-eurotrans-fictional
+eurotrans-group,APP-0078,EuroApp 0078,DEP-IT,Information Technology,USR-OWN-0186,medium,maturity,SUP-004,hybrid,65797.0,2026-07-04,synthetic-eurotrans-fictional
+eurotrans-group,APP-0079,EuroApp 0079,DEP-IT,Information Technology,USR-OWN-0158,low,maturity,SUP-004,on_prem,46208.0,2026-06-27,synthetic-eurotrans-fictional
+eurotrans-group,APP-0080,EuroApp 0080,DEP-PRO,Procurement,USR-OWN-0113,high,retirement,SUP-001,hybrid,164423.0,2026-01-23,synthetic-eurotrans-fictional
+eurotrans-group,APP-0081,EuroApp 0081,DEP-OPS,Operations,USR-OWN-0222,medium,retirement,SUP-003,iaas,308225.0,2026-09-03,synthetic-eurotrans-fictional
+eurotrans-group,APP-0082,EuroApp 0082,DEP-HR,Human Resources,USR-OWN-0141,high,retirement,SUP-008,iaas,70190.0,2026-07-04,synthetic-eurotrans-fictional
+eurotrans-group,APP-0083,EuroApp 0083,DEP-LOG,Logistics,USR-OWN-0110,critical,introduction,SUP-006,saas,166357.0,2026-09-20,synthetic-eurotrans-fictional
+eurotrans-group,APP-0084,EuroApp 0084,DEP-IT,Information Technology,USR-OWN-0286,high,decline,SUP-001,iaas,231440.0,2026-04-03,synthetic-eurotrans-fictional
+eurotrans-group,APP-0085,EuroApp 0085,DEP-PRO,Procurement,USR-OWN-0029,high,decline,SUP-006,hybrid,104503.0,2026-02-22,synthetic-eurotrans-fictional
+eurotrans-group,APP-0086,EuroApp 0086,DEP-HR,Human Resources,USR-OWN-0154,low,decline,SUP-002,hybrid,31002.0,2026-06-03,synthetic-eurotrans-fictional
+eurotrans-group,APP-0087,EuroApp 0087,DEP-OPS,Operations,USR-OWN-0268,high,maturity,SUP-008,hybrid,179688.0,2026-02-17,synthetic-eurotrans-fictional
+eurotrans-group,APP-0088,EuroApp 0088,DEP-LOG,Logistics,USR-OWN-0049,high,decline,SUP-005,iaas,73283.0,2026-11-08,synthetic-eurotrans-fictional
+eurotrans-group,APP-0089,EuroApp 0089,DEP-FIN,Finance,USR-OWN-0113,low,growth,SUP-006,on_prem,17503.0,2026-02-04,synthetic-eurotrans-fictional
+eurotrans-group,APP-0090,EuroApp 0090,DEP-PRO,Procurement,USR-OWN-0107,medium,retirement,SUP-003,on_prem,310460.0,2026-11-09,synthetic-eurotrans-fictional
+eurotrans-group,APP-0091,EuroApp 0091,DEP-SEC,Security,USR-OWN-0213,high,growth,SUP-006,saas,197790.0,2027-01-18,synthetic-eurotrans-fictional
+eurotrans-group,APP-0092,EuroApp 0092,DEP-PRO,Procurement,USR-OWN-0155,high,growth,SUP-008,saas,232979.0,2026-05-10,synthetic-eurotrans-fictional
+eurotrans-group,APP-0093,EuroApp 0093,DEP-LOG,Logistics,USR-OWN-0251,high,maturity,SUP-003,iaas,314268.0,2027-01-11,synthetic-eurotrans-fictional
+eurotrans-group,APP-0094,EuroApp 0094,DEP-OPS,Operations,USR-OWN-0241,high,growth,SUP-002,on_prem,419702.0,2026-08-28,synthetic-eurotrans-fictional
+eurotrans-group,APP-0095,EuroApp 0095,DEP-PRO,Procurement,USR-OWN-0249,high,growth,SUP-005,saas,25870.0,2026-08-04,synthetic-eurotrans-fictional
+eurotrans-group,APP-0096,EuroApp 0096,DEP-PRO,Procurement,USR-OWN-0139,high,maturity,SUP-006,saas,433091.0,2026-01-29,synthetic-eurotrans-fictional
+eurotrans-group,APP-0097,EuroApp 0097,DEP-LOG,Logistics,USR-OWN-0128,low,retirement,SUP-007,saas,357164.0,2026-06-12,synthetic-eurotrans-fictional
+eurotrans-group,APP-0098,EuroApp 0098,DEP-ENG,Engineering,USR-OWN-0107,low,growth,SUP-002,hybrid,328256.0,2026-06-28,synthetic-eurotrans-fictional
+eurotrans-group,APP-0099,EuroApp 0099,DEP-ENG,Engineering,USR-OWN-0267,critical,maturity,SUP-003,on_prem,347229.0,2026-03-25,synthetic-eurotrans-fictional
+eurotrans-group,APP-0100,EuroApp 0100,DEP-ENG,Engineering,USR-OWN-0128,medium,maturity,SUP-007,on_prem,310803.0,2026-12-09,synthetic-eurotrans-fictional
+eurotrans-group,APP-0101,EuroApp 0101,DEP-OPS,Operations,USR-OWN-0161,medium,maturity,SUP-001,iaas,436502.0,2026-11-10,synthetic-eurotrans-fictional
+eurotrans-group,APP-0102,EuroApp 0102,DEP-HR,Human Resources,USR-OWN-0181,medium,maturity,SUP-004,on_prem,164650.0,2026-10-29,synthetic-eurotrans-fictional
+eurotrans-group,APP-0103,EuroApp 0103,DEP-FIN,Finance,USR-OWN-0087,low,maturity,SUP-008,iaas,426620.0,2026-12-31,synthetic-eurotrans-fictional
+eurotrans-group,APP-0104,EuroApp 0104,DEP-PRO,Procurement,USR-OWN-0054,low,maturity,SUP-001,saas,145237.0,2026-05-16,synthetic-eurotrans-fictional
+eurotrans-group,APP-0105,EuroApp 0105,DEP-ENG,Engineering,USR-OWN-0027,low,retirement,SUP-005,on_prem,342248.0,2026-12-28,synthetic-eurotrans-fictional
+eurotrans-group,APP-0106,EuroApp 0106,DEP-LOG,Logistics,USR-OWN-0075,high,maturity,SUP-006,iaas,447839.0,2027-01-20,synthetic-eurotrans-fictional
+eurotrans-group,APP-0107,EuroApp 0107,DEP-OPS,Operations,USR-OWN-0120,high,maturity,SUP-001,on_prem,34574.0,2026-06-14,synthetic-eurotrans-fictional
+eurotrans-group,APP-0108,EuroApp 0108,DEP-ENG,Engineering,USR-OWN-0254,medium,maturity,SUP-004,hybrid,162859.0,2026-02-06,synthetic-eurotrans-fictional
+eurotrans-group,APP-0109,EuroApp 0109,DEP-FIN,Finance,USR-OWN-0038,low,introduction,SUP-002,hybrid,376432.0,2027-01-03,synthetic-eurotrans-fictional
+eurotrans-group,APP-0110,EuroApp 0110,DEP-OPS,Operations,USR-OWN-0170,critical,maturity,SUP-004,iaas,277517.0,2026-09-13,synthetic-eurotrans-fictional
+eurotrans-group,APP-0111,EuroApp 0111,DEP-SEC,Security,USR-OWN-0141,low,decline,SUP-002,on_prem,311205.0,2026-10-21,synthetic-eurotrans-fictional
+eurotrans-group,APP-0112,EuroApp 0112,DEP-ENG,Engineering,USR-OWN-0143,high,maturity,SUP-001,saas,317707.0,2026-10-29,synthetic-eurotrans-fictional
+eurotrans-group,APP-0113,EuroApp 0113,DEP-IT,Information Technology,USR-OWN-0159,medium,maturity,SUP-006,hybrid,40867.0,2027-01-21,synthetic-eurotrans-fictional
+eurotrans-group,APP-0114,EuroApp 0114,DEP-PRO,Procurement,USR-OWN-0050,critical,maturity,SUP-002,hybrid,90426.0,2026-03-20,synthetic-eurotrans-fictional
+eurotrans-group,APP-0115,EuroApp 0115,DEP-PRO,Procurement,USR-OWN-0289,medium,maturity,SUP-005,hybrid,320941.0,2026-11-03,synthetic-eurotrans-fictional
+eurotrans-group,APP-0116,EuroApp 0116,DEP-PRO,Procurement,USR-OWN-0085,medium,maturity,SUP-006,hybrid,50898.0,2027-01-13,synthetic-eurotrans-fictional
+eurotrans-group,APP-0117,EuroApp 0117,DEP-LOG,Logistics,USR-OWN-0116,medium,decline,SUP-005,hybrid,186750.0,2027-02-04,synthetic-eurotrans-fictional
+eurotrans-group,APP-0118,EuroApp 0118,DEP-HR,Human Resources,USR-OWN-0157,critical,maturity,SUP-008,hybrid,402516.0,2026-07-21,synthetic-eurotrans-fictional
+eurotrans-group,APP-0119,EuroApp 0119,DEP-IT,Information Technology,USR-OWN-0076,medium,maturity,SUP-005,iaas,378556.0,2026-11-17,synthetic-eurotrans-fictional
+eurotrans-group,APP-0120,EuroApp 0120,DEP-LOG,Logistics,USR-OWN-0125,high,maturity,SUP-001,saas,360143.0,2026-10-05,synthetic-eurotrans-fictional
+eurotrans-group,APP-0121,EuroApp 0121,DEP-PRO,Procurement,USR-OWN-0244,high,maturity,SUP-005,on_prem,354806.0,2026-09-17,synthetic-eurotrans-fictional
+eurotrans-group,APP-0122,EuroApp 0122,DEP-OPS,Operations,USR-OWN-0283,low,retirement,SUP-005,saas,385977.0,2026-08-22,synthetic-eurotrans-fictional
+eurotrans-group,APP-0123,EuroApp 0123,DEP-HR,Human Resources,USR-OWN-0288,critical,decline,SUP-007,on_prem,421068.0,2027-01-04,synthetic-eurotrans-fictional
+eurotrans-group,APP-0124,EuroApp 0124,DEP-PRO,Procurement,USR-OWN-0153,low,retirement,SUP-001,saas,143230.0,2026-05-26,synthetic-eurotrans-fictional
+eurotrans-group,APP-0125,EuroApp 0125,DEP-OPS,Operations,USR-OWN-0065,medium,growth,SUP-007,saas,276666.0,2026-09-08,synthetic-eurotrans-fictional
+eurotrans-group,APP-0126,EuroApp 0126,DEP-IT,Information Technology,USR-OWN-0098,low,retirement,SUP-008,hybrid,197739.0,2026-05-09,synthetic-eurotrans-fictional
+eurotrans-group,APP-0127,EuroApp 0127,DEP-OPS,Operations,USR-OWN-0150,critical,maturity,SUP-007,iaas,278061.0,2026-08-27,synthetic-eurotrans-fictional
+eurotrans-group,APP-0128,EuroApp 0128,DEP-HR,Human Resources,USR-OWN-0296,high,growth,SUP-007,saas,235989.0,2027-01-03,synthetic-eurotrans-fictional
+eurotrans-group,APP-0129,EuroApp 0129,DEP-PRO,Procurement,USR-OWN-0006,high,maturity,SUP-004,hybrid,55290.0,2026-07-25,synthetic-eurotrans-fictional
+eurotrans-group,APP-0130,EuroApp 0130,DEP-ENG,Engineering,USR-OWN-0011,medium,decline,SUP-001,saas,324479.0,2026-12-11,synthetic-eurotrans-fictional
+eurotrans-group,APP-0131,EuroApp 0131,DEP-FIN,Finance,USR-OWN-0274,low,maturity,SUP-003,hybrid,211065.0,2026-02-09,synthetic-eurotrans-fictional
+eurotrans-group,APP-0132,EuroApp 0132,DEP-LOG,Logistics,USR-OWN-0232,critical,growth,SUP-003,saas,324049.0,2026-09-03,synthetic-eurotrans-fictional
+eurotrans-group,APP-0133,EuroApp 0133,DEP-ENG,Engineering,USR-OWN-0201,medium,growth,SUP-003,saas,151634.0,2026-07-08,synthetic-eurotrans-fictional
+eurotrans-group,APP-0134,EuroApp 0134,DEP-IT,Information Technology,USR-OWN-0106,critical,retirement,SUP-004,iaas,28871.0,2026-08-15,synthetic-eurotrans-fictional
+eurotrans-group,APP-0135,EuroApp 0135,DEP-HR,Human Resources,USR-OWN-0201,low,maturity,SUP-008,hybrid,227128.0,2026-09-05,synthetic-eurotrans-fictional
+eurotrans-group,APP-0136,EuroApp 0136,DEP-LOG,Logistics,USR-OWN-0158,medium,growth,SUP-003,iaas,257745.0,2026-10-29,synthetic-eurotrans-fictional
+eurotrans-group,APP-0137,EuroApp 0137,DEP-FIN,Finance,USR-OWN-0101,low,growth,SUP-001,saas,111802.0,2026-10-29,synthetic-eurotrans-fictional
+eurotrans-group,APP-0138,EuroApp 0138,DEP-FIN,Finance,USR-OWN-0090,high,decline,SUP-003,hybrid,427743.0,2026-08-30,synthetic-eurotrans-fictional
+eurotrans-group,APP-0139,EuroApp 0139,DEP-LOG,Logistics,USR-OWN-0211,medium,growth,SUP-008,saas,193157.0,2026-05-21,synthetic-eurotrans-fictional
+eurotrans-group,APP-0140,EuroApp 0140,DEP-IT,Information Technology,USR-OWN-0056,medium,maturity,SUP-006,on_prem,77494.0,2026-05-16,synthetic-eurotrans-fictional
+eurotrans-group,APP-0141,EuroApp 0141,DEP-HR,Human Resources,USR-OWN-0101,medium,growth,SUP-008,saas,129824.0,2026-05-10,synthetic-eurotrans-fictional
+eurotrans-group,APP-0142,EuroApp 0142,DEP-FIN,Finance,USR-OWN-0136,low,maturity,SUP-003,hybrid,315854.0,2026-04-01,synthetic-eurotrans-fictional
+eurotrans-group,APP-0143,EuroApp 0143,DEP-LOG,Logistics,USR-OWN-0239,medium,decline,SUP-006,iaas,375674.0,2026-11-14,synthetic-eurotrans-fictional
+eurotrans-group,APP-0144,EuroApp 0144,DEP-HR,Human Resources,USR-OWN-0181,critical,growth,SUP-001,hybrid,333036.0,2026-05-11,synthetic-eurotrans-fictional
+eurotrans-group,APP-0145,EuroApp 0145,DEP-OPS,Operations,USR-OWN-0031,medium,maturity,SUP-003,on_prem,115333.0,2026-03-02,synthetic-eurotrans-fictional
+eurotrans-group,APP-0146,EuroApp 0146,DEP-LOG,Logistics,USR-OWN-0282,medium,maturity,SUP-007,iaas,264443.0,2026-10-12,synthetic-eurotrans-fictional
+eurotrans-group,APP-0147,EuroApp 0147,DEP-IT,Information Technology,USR-OWN-0083,low,maturity,SUP-002,saas,433545.0,2026-09-27,synthetic-eurotrans-fictional
+eurotrans-group,APP-0148,EuroApp 0148,DEP-OPS,Operations,USR-OWN-0119,medium,decline,SUP-003,hybrid,207722.0,2026-08-13,synthetic-eurotrans-fictional
+eurotrans-group,APP-0149,EuroApp 0149,DEP-HR,Human Resources,USR-OWN-0181,medium,introduction,SUP-005,iaas,173787.0,2026-07-16,synthetic-eurotrans-fictional
+eurotrans-group,APP-0150,EuroApp 0150,DEP-PRO,Procurement,USR-OWN-0293,medium,decline,SUP-004,saas,352504.0,2026-01-26,synthetic-eurotrans-fictional

@@ -1,0 +1,43 @@
+{
+  "organization_id": "eurotrans-group",
+  "seed": 360,
+  "generated_at_utc": "2026-12-08T18:35:42Z",
+  "currency": "EUR",
+  "event_timezone": "UTC",
+  "display_timezone": "Europe/Brussels",
+  "provenance": "synthetic-eurotrans-fictional",
+  "tables": {
+    "applications": {
+      "rows": 150,
+      "path": "data/samples/applications.csv"
+    },
+    "license_capacity": {
+      "rows": 150,
+      "path": "data/samples/license_capacity.csv"
+    },
+    "license_assignments": {
+      "rows": 3239,
+      "path": "data/samples/license_assignments.csv"
+    },
+    "incidents": {
+      "rows": 2500,
+      "path": "data/samples/incidents.csv"
+    },
+    "suppliers": {
+      "rows": 8,
+      "path": "data/samples/suppliers.csv"
+    },
+    "contracts": {
+      "rows": 150,
+      "path": "data/samples/contracts.csv"
+    },
+    "monitoring": {
+      "rows": 2240,
+      "path": "data/samples/monitoring.csv"
+    },
+    "security_risks": {
+      "rows": 180,
+      "path": "data/samples/security_risks.csv"
+    }
+  }
+}

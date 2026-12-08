@@ -1,0 +1,9 @@
+organization_id,supplier_id,supplier_name,country_code,criticality,provenance
+eurotrans-group,SUP-001,Nordic Soft AB,RO,critical,synthetic-eurotrans-fictional
+eurotrans-group,SUP-002,Rhein Cloud GmbH,BE,critical,synthetic-eurotrans-fictional
+eurotrans-group,SUP-003,Seine Analytics SAS,RO,high,synthetic-eurotrans-fictional
+eurotrans-group,SUP-004,Alpine Ops AG,SE,medium,synthetic-eurotrans-fictional
+eurotrans-group,SUP-005,Benelux Systems BV,BE,critical,synthetic-eurotrans-fictional
+eurotrans-group,SUP-006,Iberia Data SL,RO,medium,synthetic-eurotrans-fictional
+eurotrans-group,SUP-007,Baltic Secure OÜ,SE,low,synthetic-eurotrans-fictional
+eurotrans-group,SUP-008,Danube Stack SRL,EE,critical,synthetic-eurotrans-fictional

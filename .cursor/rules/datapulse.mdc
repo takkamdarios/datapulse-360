@@ -1,0 +1,16 @@
+---
+description: DataPulse 360 project conventions
+globs:
+alwaysApply: true
+---
+
+# DataPulse 360
+
+- Coding model: keep Cursor **Auto** (Cost/classic if available). Do not switch to premium routing or launch extra agents without user authorization.
+- Prefer incremental diffs, scoped tests, and existing docs. Avoid whole-repo regeneration.
+- Databricks and Power BI are mandatory for their objectives — do not substitute React charts or Python-only pipelines as completion.
+- Synthetic or licensed public data only. Never use Ypto/corporate credentials or real employee data.
+- Never commit secrets, raw restricted datasets, Terraform state, or private publisher config.
+- Publishing to GitHub write operations must go through the private local scheduler windows; local coding/tests/reads are unrestricted.
+- Update TASKS.md next step and docs/objective-tracker.md at each milestone.
+- Runtime LLM providers are configurable and separate from Cursor; default to mock offline.
