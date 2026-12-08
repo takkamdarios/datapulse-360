@@ -5,9 +5,9 @@
 | Metric | Value |
 |--------|-------|
 | Total objectives | 12 |
-| Verified complete | **0** (Power BI Desktop open + Databricks run + Kaggle CLI auth still required for full closure of 2/4/6) |
-| Strong verified partials | 1, 3, 5, 8, 9, 10, 11, 12 |
-| Completion % (verified-complete rule) | **0%** |
+| Verified complete | **1/12 (OBJ-11 Docker + kind K8s)** |
+| Strong verified partials | 1, 3, 5, 8, 9, 10, 12 |
+| Completion % (verified-complete rule) | **8.3%** |
 | Practical delivery progress | High M0–M1; Docker+K8s+Terraform+web+auth+Gold now executable |
 
 ## Runtime evidence

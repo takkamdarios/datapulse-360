@@ -7,18 +7,18 @@ Status legend: `not_started` | `in_progress` | `blocked` | `done` (implemented +
 
 | # | Objective | Mandatory | Status | Evidence | Blockers |
 |---|-----------|-----------|--------|----------|----------|
-| 1 | Public repository, README, CI, publishing automation | Yes | in_progress | Public repo; CI; publisher; PR template; Dependabot | Branch protection / issue #1 close pending |
-| 2 | Genuine Kaggle data + reproducible synthetic data | Yes | in_progress | Synthetic + UCI AI4I | Kaggle IT tickets auth pending |
-| 3 | Bronze / Silver / Gold pipeline implemented & tested | Yes | in_progress | Local medallion + tests; Gold CSV/parquet | Not yet PySpark/Delta on Databricks |
-| 4 | Actual Databricks workspace execution verified | Yes | blocked | — | Free Edition auth |
-| 5 | Data quality, lineage, star schema verified | Yes | in_progress | Silver quarantine + star-schema.md + Gold dims/facts | dim_date/dim_asset incomplete; Databricks SQL pending |
-| 6 | Genuine Power BI Executive + App Owner reports | Yes | not_started | DAX draft + Gold exports | Desktop validation pending |
-| 7 | DAX validated + IT operations analytics | Yes | not_started | measures.md | Depends on #6 |
-| 8 | Predictive maintenance model trained & evaluated | No | in_progress | metrics JSON; Gold predictions | MLflow tracking thin; joblib local-only |
-| 9 | Application portfolio UI + actual Figma design | No | not_started | API only | — |
-| 10 | AI Data Analyst + custom MCP server | No | in_progress | 8 tools + auth tests | LLM analyst UX not built; AgentSphere wire pending |
-| 11 | Docker + local Kubernetes both running & tested | Yes | in_progress | Docker `:8360` healthy | K8s tools missing |
-| 12 | Terraform validate, security checks, docs, evidence | No | not_started | README stub | Terraform CLI missing |
+| 1 | Public repository, README, CI, publishing automation | Yes | in_progress | Public repo; CI python green; PR #14 merged; publisher task | GitGuardian flagged demo secrets; branch protection |
+| 2 | Genuine Kaggle data + reproducible synthetic data | Yes | in_progress | Synthetic seed 360; UCI AI4I | **Kaggle auth** (`kaggle auth login`) |
+| 3 | Bronze / Silver / Gold pipeline implemented & tested | Yes | in_progress | Local medallion + tests; Gold KPIs | Databricks Delta execution still required for full close with #4 |
+| 4 | Actual Databricks workspace execution verified | Yes | blocked | Notebooks 01–03 ready | Free Edition auth |
+| 5 | Data quality, lineage, star schema verified | Yes | in_progress | Silver quarantine; dim_date/dim_asset; FK/license tests | Databricks SQL lineage evidence |
+| 6 | Genuine Power BI Executive + App Owner reports | Yes | in_progress | PBIP/TMDL + open-in-desktop steps | Desktop open/save + screenshots |
+| 7 | DAX validated + IT operations analytics | Yes | in_progress | measures.tmdl + Python Gold cross-check matrix | Power BI measure result column |
+| 8 | Predictive maintenance model trained & evaluated | No | in_progress | RF metrics; 10k Gold predictions | Richer MLflow UI evidence |
+| 9 | Application portfolio UI + actual Figma design | No | in_progress | Next.js pages + screenshots | Figma file verification |
+| 10 | AI Data Analyst + custom MCP server | No | in_progress | 8 MCP tools + auth | Real LLM provider + analyst UX |
+| 11 | Docker + local Kubernetes both running & tested | Yes | done | Compose `:8360`; kind `datapulse` Ready; `:8361` health | — |
+| 12 | Terraform validate, security checks, docs, evidence | No | in_progress | `terraform validate` success; modules; screenshots | Resolve GitGuardian on demo creds |
 
-**Score:** 0/12 fully verified · Mandatory core incomplete: 1–7, 11  
-**Last updated:** 2026-12-08 20:05 Europe/Brussels
+**Score:** **1/12** verified complete · Mandatory remaining: 1–7  
+**Last updated:** 2026-12-08 20:50 Europe/Brussels
