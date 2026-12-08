@@ -58,6 +58,16 @@ def build_gold(silver_dir: Path, gold_dir: Path) -> dict[str, Any]:
         if not inc.empty
         else pd.DataFrame()
     )
+    dim_date = pd.DataFrame(
+        {
+            "date_key": pd.date_range("2024-01-01", "2027-12-31", freq="D").strftime("%Y%m%d").astype(int),
+            "full_date": pd.date_range("2024-01-01", "2027-12-31", freq="D").strftime("%Y-%m-%d"),
+            "year": pd.date_range("2024-01-01", "2027-12-31", freq="D").year,
+            "month": pd.date_range("2024-01-01", "2027-12-31", freq="D").month,
+            "day": pd.date_range("2024-01-01", "2027-12-31", freq="D").day,
+            "day_name": pd.date_range("2024-01-01", "2027-12-31", freq="D").day_name(),
+        }
+    )
 
     # Facts / KPI tables
     application_cost_summary = apps[["application_id", "application_name", "department_name", "annual_cost_eur", "renewal_date", "criticality"]].copy()
@@ -178,29 +188,59 @@ def build_gold(silver_dir: Path, gold_dir: Path) -> dict[str, Any]:
         ]
     )
 
-    # equipment_failure_predictions placeholder until ML writes Gold
-    equipment_failure_predictions = pd.DataFrame(
-        columns=[
-            "asset_id",
-            "failure_probability",
-            "model_version",
-            "evaluated_at_utc",
-            "benchmark_label",
-        ]
+    pred_path = gold_dir / "equipment_failure_predictions" / "equipment_failure_predictions.parquet"
+    if pred_path.exists():
+        equipment_failure_predictions = pd.read_parquet(pred_path)
+    else:
+        equipment_failure_predictions = pd.DataFrame(
+            columns=[
+                "asset_id",
+                "failure_probability",
+                "model_version",
+                "evaluated_at_utc",
+                "benchmark_label",
+                "review_priority",
+            ]
+        )
+
+    dim_asset = (
+        equipment_failure_predictions[["asset_id"]].drop_duplicates()
+        if not equipment_failure_predictions.empty and "asset_id" in equipment_failure_predictions.columns
+        else pd.DataFrame(columns=["asset_id"])
     )
+    if not dim_asset.empty:
+        dim_asset = dim_asset.assign(
+            asset_type="ai4i_synthetic_machine",
+            benchmark_label="AI4I-2020-synthetic-industrial-benchmark-NOT-safety-critical",
+        )
+
+    fact_maintenance_predictions = equipment_failure_predictions.copy()
+    if not fact_incidents.empty and "created_at" in fact_incidents.columns:
+        fact_incidents = fact_incidents.copy()
+        fact_incidents["date_key"] = pd.to_datetime(fact_incidents["created_at"], utc=True, errors="coerce").dt.strftime(
+            "%Y%m%d"
+        ).astype("Int64")
+
+    flagged = 0
+    if not equipment_failure_predictions.empty and "review_priority" in equipment_failure_predictions.columns:
+        flagged = int((equipment_failure_predictions["review_priority"] == "high").sum())
+    management_kpis["model_flagged_equipment"] = flagged
 
     outputs = {
+        "dim_date": dim_date,
         "dim_application": dim_application,
         "dim_department": dim_department,
         "dim_supplier": dim_supplier,
         "dim_license_type": dim_license_type,
         "dim_incident_category": dim_incident_category,
+        "dim_asset": dim_asset,
         "fact_incidents": fact_incidents,
         "fact_license_usage": asn,
         "fact_application_cost": application_cost_summary,
         "fact_application_monitoring": monitoring,
         "fact_security_events": risks,
         "fact_contracts": contracts,
+        "fact_maintenance_predictions": fact_maintenance_predictions,
         "application_cost_summary": application_cost_summary,
         "license_utilization": license_utilization,
         "license_optimization_candidates": license_optimization_candidates,

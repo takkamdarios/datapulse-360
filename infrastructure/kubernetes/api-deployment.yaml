@@ -1,0 +1,90 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: datapulse-api
+  namespace: datapulse
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: datapulse-api
+  template:
+    metadata:
+      labels:
+        app: datapulse-api
+    spec:
+      containers:
+        - name: api
+          image: datapulse-api:local
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+          env:
+            - name: SAMPLE_OUTPUT_DIR
+              value: /app/data/samples
+            - name: GOLD_DIR
+              value: /app/data/gold
+            - name: JWT_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: datapulse-secrets
+                  key: jwt_secret
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 15
+            periodSeconds: 20
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: "1"
+              memory: 1Gi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: datapulse-api
+  namespace: datapulse
+spec:
+  selector:
+    app: datapulse-api
+  ports:
+    - port: 8360
+      targetPort: 8000
+  type: ClusterIP
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: datapulse-secrets
+  namespace: datapulse
+type: Opaque
+stringData:
+  jwt_secret: change-me-local-only
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: datapulse-api-allow
+  namespace: datapulse
+spec:
+  podSelector:
+    matchLabels:
+      app: datapulse-api
+  policyTypes: ["Ingress"]
+  ingress:
+    - from:
+        - podSelector: {}
+        - namespaceSelector: {}
+      ports:
+        - protocol: TCP
+          port: 8000
