@@ -6,10 +6,10 @@
 
 ### Next step (resume here)
 
-1. Confirm GitHub Actions CI on first `develop` push; fix if red.
-2. Install Kaggle CLI (`pip install kaggle`), place personal `kaggle.json` in `%USERPROFILE%\.kaggle\` (never commit), download AI4I or IT tickets into `data/raw/`, update `docs/dataset-registry.md`.
-3. Scaffold local PySpark Bronze→Silver→Gold under `databricks/` with unit tests (Objective 3).
-4. Start Databricks Free Edition auth checklist in `docs/learning/`.
+1. Scaffold Bronze→Silver→Gold local pipeline (PySpark/Delta where practical) under `databricks/` + quality tests (Objective 3 / issue #3).
+2. Databricks Free Edition: create/login workspace, document auth, run one real Bronze/Silver/Gold job and save sanitized evidence (Objective 4).
+3. Optional: add `%USERPROFILE%\.kaggle\kaggle.json` and download IT Service Tickets for incident taxonomy enrichment (issue #2 remainder).
+4. Keep Auto model selected; publish only via private publisher windows.
 
 ### Done this session
 
