@@ -1,11 +1,11 @@
 from __future__ import annotations
 
 from importlib.machinery import SourceFileLoader
-from pathlib import Path
+
+from fastapi.testclient import TestClient
 
 from data.generators.generate import generate_all
 from data.pipelines.run_medallion import run_all
-from fastapi.testclient import TestClient
 
 
 def _load_mcp():
