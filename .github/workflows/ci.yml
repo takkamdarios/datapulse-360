@@ -6,9 +6,17 @@ on:
   pull_request:
     branches: [main, develop]
 
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
 jobs:
   python:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,8 +29,12 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r backend/requirements.txt
       - name: Ruff check
-        run: ruff check data backend tests
+        run: ruff check data backend tests mcp-server/src
       - name: Generate samples
         run: python -m data.generators.generate --seed 360 --output data/samples
+      - name: Medallion local pipeline
+        run: python -m data.pipelines.run_medallion --sample-dir data/samples --bronze-dir data/bronze --silver-dir data/silver --gold-dir data/gold
       - name: Pytest
         run: pytest -q
+      - name: Docker build API
+        run: docker build -f backend/Dockerfile -t datapulse-api:ci .

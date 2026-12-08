@@ -1,0 +1,62 @@
+{
+  "best_model": "random_forest",
+  "metrics": {
+    "logistic_baseline": {
+      "precision": 0.13541666666666666,
+      "recall": 0.7647058823529411,
+      "f1": 0.23008849557522124,
+      "roc_auc": 0.8771940080379976,
+      "confusion_matrix": [
+        [
+          2000,
+          415
+        ],
+        [
+          20,
+          65
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           0       0.99      0.83      0.90      2415\n           1       0.14      0.76      0.23        85\n\n    accuracy                           0.83      2500\n   macro avg       0.56      0.80      0.57      2500\nweighted avg       0.96      0.83      0.88      2500\n"
+    },
+    "random_forest": {
+      "precision": 0.7692307692307693,
+      "recall": 0.47058823529411764,
+      "f1": 0.583941605839416,
+      "roc_auc": 0.9680745341614907,
+      "confusion_matrix": [
+        [
+          2403,
+          12
+        ],
+        [
+          45,
+          40
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           0       0.98      1.00      0.99      2415\n           1       0.77      0.47      0.58        85\n\n    accuracy                           0.98      2500\n   macro avg       0.88      0.73      0.79      2500\nweighted avg       0.97      0.98      0.97      2500\n"
+    }
+  },
+  "feature_columns": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "excluded_leakage_columns": [
+    "TWF",
+    "HDF",
+    "PWF",
+    "OSF",
+    "RNF"
+  ],
+  "seed": 360,
+  "train_size": 7500,
+  "test_size": 2500,
+  "positive_rate": 0.0339,
+  "model_path": "machine-learning/artifacts/model_random_forest-seed360.joblib",
+  "benchmark_label": "AI4I-2020-synthetic-industrial-benchmark-NOT-safety-critical",
+  "trained_at_utc": "2026-12-08T19:00:55Z",
+  "disclaimer": "Synthetic AI4I benchmark probabilities are not safety-critical recommendations."
+}

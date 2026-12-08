@@ -40,6 +40,8 @@ yarn-error.log*
 # Data artifacts (keep schemas/samples; exclude raw/restricted)
 data/raw/**
 !data/raw/.gitkeep
+!data/raw/README.md
+!data/raw/**/.gitkeep
 data/bronze/**
 !data/bronze/.gitkeep
 data/silver/**
@@ -51,6 +53,9 @@ data/gold/**
 mlruns/
 machine-learning/mlruns/
 !machine-learning/mlruns/.gitkeep
+machine-learning/artifacts/*.joblib
+!machine-learning/artifacts/.gitkeep
+!machine-learning/artifacts/*.json
 
 # Large / generated
 *.pbix
